@@ -1,6 +1,6 @@
 Bem vindo a newsletter do Android Dev BR.
 Toda semana publicamos o que rolou de mais interessante no nosso Slack.
-Quer participar da conversa? Acesse www.androiddevbr.org e participe entre no nosso Slack.
+Quer participar da conversa? Acesse www.androiddevbr.org e entre no nosso Slack.
 
 ## Arquivo
 [03. Mais de Mil!](https://github.com/androiddevbr/newsletter/wiki/03.-Mais-de-Mil!)
