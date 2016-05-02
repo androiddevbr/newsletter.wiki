@@ -2,6 +2,10 @@ Toda semana publicamos o que rolou de mais interessante no nosso Slack.
 Quer participar da conversa? Acesse www.androiddevbr.org e entre no nosso Slack.
 
 ## Arquivo
+[06. Muito conteúdo](https://github.com/androiddevbr/newsletter/wiki/06.-Muito-conte%C3%BAdo-(02-05-2016))
+--
+[05. Aquecimento (25 04 2016)](https://github.com/androiddevbr/newsletter/wiki/05.-Aquecimento-(25-04-2016))
+--
 [04. Canais, canais (18 04 2016)](https://github.com/androiddevbr/newsletter/wiki/04.-Canais,-canais---(18-04-2016))
 --
 [03. Mais de Mil! (11 04 2016)](https://github.com/androiddevbr/newsletter/wiki/03.-Mais-de-Mil!-(11-04-2016))
