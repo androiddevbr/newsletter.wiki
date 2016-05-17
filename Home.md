@@ -2,6 +2,8 @@ Toda semana publicamos o que rolou de mais interessante no nosso Slack.
 Quer participar da conversa? Acesse www.androiddevbr.org e entre no nosso Slack.
 
 ## Arquivo
+[08. Google I/O!](https://github.com/androiddevbr/newsletter/wiki/08.-Google-I-O!)
+--
 [07. Muita conversa boa (09.05.2016)](https://github.com/androiddevbr/newsletter/wiki/07.-Muita-conversa-boa-(09.05.2016))
 --
 [06. Muito conteúdo](https://github.com/androiddevbr/newsletter/wiki/06.-Muito-conte%C3%BAdo-(02-05-2016))
