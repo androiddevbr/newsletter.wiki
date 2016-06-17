@@ -2,6 +2,8 @@ Toda semana publicamos o que rolou de mais interessante no nosso Slack.
 Quer participar da conversa? Acesse www.androiddevbr.org e entre no nosso Slack.
 
 ## Arquivo
+[12. Stickers! (13 06 2016)](https://github.com/androiddevbr/newsletter/wiki/12.-Stickers!-(13-06-2016))
+--
 [11.Reactive Android Dev BR (06 06 2016)](https://github.com/androiddevbr/newsletter/wiki/11.-Reactive-Android-Dev-BR-(06-06-2016))
 --
 [10. Pós Google I O (30 05 2016)](https://github.com/androiddevbr/newsletter/wiki/10.-P%C3%B3s-Google-I-O-(30-05-2016))
