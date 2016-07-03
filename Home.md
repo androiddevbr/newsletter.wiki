@@ -3,6 +3,7 @@ Quer participar da conversa? Acesse www.androiddevbr.org e entre no nosso Slack.
 
 ## Arquivo
 [14. Season finale? (28 06 2016)](https://github.com/androiddevbr/newsletter/wiki/14.-Season-finale%3F-(28-06-2016))
+--
 [13. Mantendo o ritmo (20 06 2016)](https://github.com/androiddevbr/newsletter/wiki/13.-Mantendo-o-ritmo-(20-06-2016))
 --
 [12. Stickers! (13 06 2016)](https://github.com/androiddevbr/newsletter/wiki/12.-Stickers!-(13-06-2016))
