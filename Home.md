@@ -2,6 +2,10 @@ Toda semana publicamos o que rolou de mais interessante no nosso Slack.
 Quer participar da conversa? Acesse www.androiddevbr.org e entre no nosso Slack.
 
 ## Arquivo
+[#16. Growth and hacking (11 07 2016)](https://github.com/androiddevbr/newsletter/wiki/%2316.-Growth-and-hacking-(11-07-2016))
+--
+[#15. N is for Nougat (04 07 2016)](https://github.com/androiddevbr/newsletter/wiki/%2315.-N-is-for-Nougat-(04-07-2016))
+--
 [14. Season finale? (28 06 2016)](https://github.com/androiddevbr/newsletter/wiki/14.-Season-finale%3F-(28-06-2016))
 --
 [13. Mantendo o ritmo (20 06 2016)](https://github.com/androiddevbr/newsletter/wiki/13.-Mantendo-o-ritmo-(20-06-2016))
