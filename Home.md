@@ -2,6 +2,8 @@ Toda semana publicamos o que rolou de mais interessante no nosso Slack.
 Quer participar da conversa? Acesse www.androiddevbr.org e entre no nosso Slack.
 
 ## Arquivo
+[#17. Diversificando (18 07 2016)](https://github.com/androiddevbr/newsletter/wiki/%2317.-Diversificando-(18-07-2016))
+--
 [#16. Growth and hacking (11 07 2016)](https://github.com/androiddevbr/newsletter/wiki/%2316.-Growth-and-hacking-(11-07-2016))
 --
 [#15. N is for Nougat (04 07 2016)](https://github.com/androiddevbr/newsletter/wiki/%2315.-N-is-for-Nougat-(04-07-2016))
