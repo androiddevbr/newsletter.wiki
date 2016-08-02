@@ -2,6 +2,8 @@ Toda semana publicamos o que rolou de mais interessante no nosso Slack.
 Quer participar da conversa? Acesse www.androiddevbr.org e entre no nosso Slack.
 
 ## Arquivo
+[#19. Muito trabalho (01 08 2016) ](https://github.com/androiddevbr/newsletter/wiki/%2319.-Muito-trabalho-(01-08-2016))
+--
 [#18. Relembrando (26 07 2016)](https://github.com/androiddevbr/newsletter/wiki/%2318.-Relembrando-(26-07-2016))
 --
 [#17. Diversificando (18 07 2016)](https://github.com/androiddevbr/newsletter/wiki/%2317.-Diversificando-(18-07-2016))
