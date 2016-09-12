@@ -2,6 +2,8 @@ Toda semana publicamos o que rolou de mais interessante no nosso Slack.
 Quer participar da conversa? Acesse www.androiddevbr.org e entre no nosso Slack.
 
 ## Arquivo
+[#22. Nougat is here](https://github.com/androiddevbr/newsletter/wiki/%2322.-Nougat-is-here)
+-- 
 [#21. Mil e quinhentos!](https://github.com/androiddevbr/newsletter/wiki/%2321.-Mil-e-quinhentos!)
 -- 
 [#20. Android DevConference](https://github.com/androiddevbr/newsletter/wiki/%2320.-Android-DevConference)
