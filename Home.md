@@ -2,6 +2,14 @@ Toda semana publicamos o que rolou de mais interessante no nosso Slack.
 Quer participar da conversa? Acesse www.androiddevbr.org e entre no nosso Slack.
 
 ## Arquivo
+[#30.  Volta à rotina](https://androiddevbr.slack.com/files/daviddeveloper/F3S08BPL3/_30___Volta_a_rotina)
+--
+[#29. Stranger Things](https://slack-files.com/T040C9AJ7-F3GCGLS4B-918a27cd20)
+--
+[#28. Novos moderadores](https://slack-files.com/T040C9AJ7-F3E1XSLMV-9e960c14ac)
+--
+[#26. Dois mil!](https://github.com/androiddevbr/newsletter/wiki/%2326.-Dois-mil!)
+--
 [#25. Idas e Vindas (07.11.2016)](https://github.com/androiddevbr/newsletter/wiki/%2325.-Idas-e--Vindas-(07.11.2016))
 --
 [#24. Ritmo normal (19.09.2016)](https://github.com/androiddevbr/newsletter/wiki/%2324.-Ritmo-normal-(19.09.2016))
